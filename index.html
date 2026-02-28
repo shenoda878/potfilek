@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shenoda | Frontend Developer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+<!-- LOADER -->
+<div id="loader">
+<div class="spinner"></div>
+</div>
+
+
+<!-- HEADER -->
+<header>
+
+<div  class="logo">Shenoda.dev</div>
+
+<span  onclick="toggelMenu()" class="open-close-menu"><i class="fa-solid fa-bars"></i></span>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+
+</nav>
+<button id="themeToggle">🌙</button>
+
+</header>
+
+
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+<div class="hero-text">
+
+<h1>Hi, I'm Shenoda</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+Frontend Developer creating modern and professional websites.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+<img src="profile.jpg" class="profile">
+
+</section>
+
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+<h2>About Me</h2>
+
+<p>
+
+My name is Shenoda Youssef Hanna.  
+Frontend developer specializing in HTML, CSS, and JavaScript.  
+I build fast, responsive, and professional websites.
+
+</p>
+
+</section>
+
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+
+<h2>Skills</h2>
+
+
+<div class="skill">
+
+<p>HTML</p>
+
+<div class="progress">
+<div style="width:95%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<p>CSS</p>
+
+<div class="progress">
+<div style="width:90%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<p>JavaScript</p>
+
+<div class="progress">
+<div style="width:94%"></div>
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+
+<div class="card">
+
+<img src="صح4.png">
+
+<h3>Ecommerce Website</h3>
+
+<p>Modern ecommerce design</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="صح1.png">
+
+<h3>learning Website</h3>
+
+<p>Company responsive website</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="صح2.png">
+
+<h3>AI website</h3>
+
+<p>Website in it AI</p>
+
+</div>
+<div class="card">
+
+<img src="صح3.png">
+
+<h3>Princig Page</h3>
+
+<p>Completly Information</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input id="name" placeholder="Name" required>
+
+<input id="email" placeholder="Email" required>
+
+<textarea id="message" placeholder="Message" required></textarea>
+
+<button type="submit">Send via WhatsApp</button>
+
+</form>
+
+<p id="success"></p>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+
+© 2026 Shenoda | Frontend Developer
+
+</footer>
+
+
+
+
+<!-- WhatsApp -->
+<a href="https://wa.me/201234567890" class="social-float whatsapp" target="_blank">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+      <path d="M12 2a10 10 0 0 0-8.7 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/>
+    </svg>
+  </a>
+  
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/shenoda_frontend/" class="social-float instagram" target="_blank">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+      <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm4.5-.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+    </svg>
+  </a>
+  
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/profile.php?id=61574410559147&locale=ar_AR" class="social-float facebook" target="_blank">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+      <path d="M12 2C6.5 2 2 6.5 2 12c0 4.9 3.6 8.9 8.3 9.8v-6.9h-2.5v-2.9h2.5V9.4c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6v1.9h2.9l-.5 2.9h-2.4v6.9C18.4 20.9 22 16.9 22 12c0-5.5-4.5-10-10-10z"/>
+    </svg>
+  </a>
+
+<script src="main.js"></script>
+
+</body>
+</html>
